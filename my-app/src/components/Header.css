@@ -1,0 +1,57 @@
+.header {
+  background: #0d5c7d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+  
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-icon {
+  font-size: 25px;
+  cursor: pointer;
+  margin-top: 70px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  margin-top: 84px;
+  margin-left: 10px;
+}
+
+.logo .dot {
+  color: rgb(168, 4, 4);
+  margin-top: 6px;
+}
+
+.right {
+  display: flex;
+  gap: 16px;
+  margin-top: 70px;
+}
+
+.icon {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Responsive for iPhone 14 Pro Max */
+@media (max-width: 430px) {
+  .header {
+    padding: 10px 12px;
+  }
+  .logo {
+    font-size: 16px;
+  }
+  .menu-icon, .icon {
+    font-size: 18px;
+  }
+}

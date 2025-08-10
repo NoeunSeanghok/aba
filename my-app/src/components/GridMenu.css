@@ -1,0 +1,39 @@
+.grid-menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #fdfdfd;
+  color: white;
+  gap: 2px;
+}
+
+.grid-item {
+    background: #02374d;
+ ;
+  padding: 40px 15px;
+  text-align: center;
+  border: none;
+  box-shadow: white;
+}
+
+.grid-item .icon {
+  font-size: 40px;
+  margin-bottom: 6px;
+}
+
+.grid-item span {
+  font-size: 19px;
+  
+}
+
+/* Responsive for iPhone 14 Pro Max */
+@media (max-width: 430px) {
+  .grid-item {
+    padding: 15px 5px;
+  }
+  .grid-item .icon {
+    font-size: 24px;
+  }
+  .grid-item span {
+    font-size: 12px;
+  }
+}
